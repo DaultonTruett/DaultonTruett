@@ -17,9 +17,6 @@ I'm especially interested in **defense and aerospace software engineering**, and
 ### [ParaStudy](https://github.com/DaultonTruett/ParaStudy) — live at [parastudy.us](https://parastudy.us)
 A full-stack study platform that helps paramedics and other healthcare providers master emergency medications: a public medication reference, personal flashcard decks, and quizzes with saved results. Angular/TypeScript front end, Node/Express API, MongoDB, JWT authentication with automated password recovery, and an admin interface for content management. Deployed on AWS EC2 behind Nginx and Cloudflare. Built from my own experience studying for the job I now do.
 
-### [Disease_Diagnosis](https://github.com/DaultonTruett/Disease_Diagnosis)
-Python application using PostgreSQL, Plotly/Dash, pandas, and scikit-learn to visualize a medical dataset and predict diagnoses from patient features.
-
 ### [3D_Scene_OpenGL](https://github.com/DaultonTruett/3D_Scene_OpenGL)
 A modern OpenGL application rendering a textured 3D scene built from primitive shapes, with directional and point lighting and keyboard/mouse camera movement. (C++)
 
